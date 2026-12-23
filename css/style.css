@@ -1302,3 +1302,12 @@ html, body, a, button, input, textarea, select {
 .dragon-cursor-reticle {
   display: none !important;
 }
+/* Force Botpress Webchat Outer Frame to Valyrian Steel Silver */
+#bp-web-widget-container,
+#bp-web-widget-container iframe,
+iframe[title*="Botpress"],
+iframe[src*="botpress"] {
+border: 1.5px solid rgba(176, 190, 208, 0.65) !important;
+box-shadow: 0 0 18px rgba(148, 163, 184, 0.3) !important;
+border-radius: 12px !important;
+}
